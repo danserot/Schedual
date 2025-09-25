@@ -1,10 +1,11 @@
 import React, { Component } from "react";
 import Calendar from "./calendar";
+import Login from "./login";
 export class Header extends Component {
-   constructor() {
+  constructor() {
     super();
-
-}
+    this.state = { isOpen: false };
+  }
   render() {
     return (
       <header>
@@ -13,7 +14,11 @@ export class Header extends Component {
           <p>На сегодня</p>
         </div>
         <div>
-          <h3>Account</h3>
+          <div onClick={() => this.setState({ isOpen: !this.state.isOpen })}>
+            <h3>Account</h3>
+            
+            {this.state.isOpen ? <Login /> : <></>}
+          </div>
           <Calendar />
         </div>
       </header>
