@@ -1,0 +1,142 @@
+.today-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 24px;
+  min-width: 0;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.hero-panel,
+.calendar,
+.deadline-panel {
+  border: 1px solid rgba(223, 230, 240, 0.9);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.hero-panel {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.hero-copy {
+  min-width: 0;
+  max-width: 660px;
+}
+
+.hero-copy h1 {
+  max-width: 760px;
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(2.4rem, 6vw, 5.4rem);
+  font-weight: 850;
+  line-height: 0.98;
+}
+
+.hero-copy p:last-child {
+  max-width: 570px;
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.section-label {
+  margin: 0 0 10px;
+  color: var(--blue);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.timeline-panel {
+  padding: 22px;
+  border-radius: 8px;
+  background: #101827;
+  color: #ffffff;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panel-heading h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.timeline-panel .section-label {
+  color: #8bb7ff;
+}
+
+.date-chip {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: #c9d5e8;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.task-list {
+  display: grid;
+  gap: 10px;
+}
+
+.side-column {
+  display: grid;
+  align-content: start;
+  gap: 24px;
+}
+
+.deadline-panel {
+  padding: 22px;
+}
+
+.panel-heading.compact {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 980px) {
+  .today-page {
+    grid-template-columns: 1fr;
+  }
+
+  .side-column {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .today-page {
+    max-width: 358px;
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .stats-grid,
+  .side-column {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel {
+    padding: 24px;
+  }
+}

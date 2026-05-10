@@ -1,0 +1,83 @@
+.calendar {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  padding: 22px;
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.calendar-header h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.08rem;
+  font-weight: 850;
+}
+
+.calendar-header button {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 900;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.calendar-header button:hover {
+  border-color: #bfd0f7;
+  background: var(--blue-soft);
+}
+
+.week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.week-days div {
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 850;
+  text-align: center;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.calendar-day {
+  display: flex;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 750;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.calendar-day:hover {
+  background: var(--blue-soft);
+}
+
+.today {
+  background: var(--blue);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 22px rgba(37, 99, 235, 0.28);
+}

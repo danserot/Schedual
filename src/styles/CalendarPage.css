@@ -1,0 +1,86 @@
+.calendar-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+  gap: 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.page-card {
+  border: 1px solid rgba(223, 230, 240, 0.9);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--shadow);
+  padding: clamp(24px, 4vw, 42px);
+}
+
+.calendar-overview {
+  display: grid;
+  gap: 24px;
+}
+
+.calendar-overview h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+  line-height: 1;
+}
+
+.calendar-overview p:last-child {
+  max-width: 560px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.calendar-session-list {
+  display: grid;
+  gap: 14px;
+}
+
+.calendar-session-list article {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.calendar-session-list article:last-child {
+  border-bottom: 0;
+}
+
+.calendar-session-list time,
+.calendar-session-list span {
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 850;
+}
+
+.calendar-session-list h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.calendar-session-list p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 980px) {
+  .calendar-page {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .calendar-page {
+    max-width: 358px;
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .calendar-session-list article {
+    grid-template-columns: 1fr;
+  }
+}
